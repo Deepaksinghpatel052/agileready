@@ -15,4 +15,4 @@ pyttsx3==2.71
 pytz==2019.1
 pywin32==224
 six==1.12.0
-sqlparse==0.3.0
+sqlparse==0.5.4
