@@ -3,7 +3,7 @@ cffi==1.12.3
 cryptography==2.7
 Django==2.2.2
 django-extensions==2.2.1
-djangorestframework==3.10.3
+djangorestframework==3.17.2
 mysqlclient==1.4.2
 Pillow==6.1.0
 psycopg2-binary==2.8.4
